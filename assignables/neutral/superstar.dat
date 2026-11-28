@@ -13,5 +13,6 @@ Suparstar
 スーパースターは踊りを踊って全プレイヤーにランダムな効果をもたらす第三陣営です。
 *ability
 $withImage
-images/danceButton.png
+images/superstarButton.png
 その場で小刻みにダンスを踊ることで全プレイヤーにランダムな効果を与えます。
+切り替えアクションキー(デフォルトでは左シフト)を押してる間は、踊ってもダンスが進行しません。
