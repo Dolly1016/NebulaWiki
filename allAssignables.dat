@@ -80,6 +80,7 @@
 ジャッカル (Jackal);neutral/jackal
 └ サイドキック (Sidekick);neutral/sidekick
 ジェスター (Jester);neutral/jester
+ネメシス (Nemesis) <bdg s>;neutral/nemesis
 オポチュニスト (Opportunist);neutral/opportunist
 パパラッチ (Paparazzo);neutral/paparazzo
 プレイグ (Plague);neutral/plague
@@ -87,6 +88,7 @@
 妖狐 (Spectre);neutral/spectre
 ├ 子狐 (S. Follower);neutral/spectreFollower
 └ 背徳者 (Immoralist);neutral/immoralist
+スーパースター (Superstar) <bdg s>;neutral/superstar
 タイラント (Tyrant);neutral/tyrant
 ヴァニティ (Vanity);neutral/vanity
 ヴァルチャー (Vulture);neutral/vulture
